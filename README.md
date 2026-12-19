@@ -1,4 +1,6 @@
-# MiniCap Homebrew tap
+# Homebrew Tap for @naoonaoon
+
+## MiniCap
 
 Run `brew install naoonaoon/tap/minicap` on Apple Silicon with macOS 14 or later and Xcode Command Line Tools.
 
