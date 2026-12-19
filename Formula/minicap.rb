@@ -1,9 +1,9 @@
 class Minicap < Formula
   desc "Queue and merge clipboard items from the macOS menu bar"
   homepage "https://github.com/naoonaoon/minicap"
-  url "https://github.com/naoonaoon/minicap/releases/download/v0.4.0/MiniCap-v0.4.0-source.tar.gz"
-  version "0.4.0"
-  sha256 "0cec929706b278ca8d6cdc4e24046af982a630ce415f8807a25f91adb7b3a289"
+  url "https://github.com/naoonaoon/minicap/releases/download/v0.4.1/MiniCap-v0.4.1-source.tar.gz"
+  version "0.4.1"
+  sha256 "07774dcf02d69ef736c8832ada67cc6dfa44c9839a969cb91c56c10406c1b234"
   license "MIT"
 
   depends_on arch: :arm64
